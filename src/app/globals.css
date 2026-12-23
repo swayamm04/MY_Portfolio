@@ -1,0 +1,31 @@
+:root {
+  --wall: #2C2933;
+  --ink: #F2ECE2;
+  --ink-60: rgba(242, 236, 226, 0.6);
+  --ink-35: rgba(242, 236, 226, 0.35);
+  --ink-15: rgba(242, 236, 226, 0.15);
+  --chip-on: #F3B562;
+  --chip-ink: #1F1D24;
+  --drawer: #34303D;
+  --page: #231F29;
+  --band: #2A2631;
+  --mat: #B8893E;
+  --add-hover: #E2D8C8;
+  --accent: #F2ECE2;
+  --accent-ink: #1F1D24;
+  --serif: "Newsreader", Georgia, serif;
+  --mono: "DM Mono", ui-monospace, monospace;
+  --cond: "Oswald", "Arial Narrow", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+html {
+  background: var(--wall);
+  color: var(--ink);
+}
