@@ -2,9 +2,27 @@ import type { Metadata } from "next";
 import "@/styles/photography-fonts.css";
 import "./globals.css";
 
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL;
+
 export const metadata: Metadata = {
+  ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: "My portfolio.",
-  description: "Khushan Gowda GH - Portfolio",
+  description:
+    "Khushan Gowda GH — M.E. Big Data Analytics, Full-Stack Developer & AI/ML Engineer.",
+  openGraph: {
+    title: "Khushan Gowda GH — Portfolio",
+    description:
+      "M.E. Big Data Analytics, Full-Stack Developer & AI/ML Engineer.",
+    type: "website",
+    siteName: "Khushan Gowda GH",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Khushan Gowda GH — Portfolio",
+    description:
+      "M.E. Big Data Analytics, Full-Stack Developer & AI/ML Engineer.",
+  },
 };
 
 export default function RootLayout({
