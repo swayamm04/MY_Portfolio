@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import ProjectsPage from "@/components/ProjectsPage";
 
@@ -6,5 +7,9 @@ export const metadata: Metadata = {
 };
 
 export default function ProjectsRoute() {
-  return <ProjectsPage />;
+  return (
+    <Suspense fallback={null}>
+      <ProjectsPage />
+    </Suspense>
+  );
 }

@@ -725,20 +725,22 @@ export default function PortfolioHome() {
           </div>
           <div className="experience-details">
             {/* Card for Freelance Web Developer */}
-            <div className="experience-card">
-              <div className="description">
-                <h3>Freelance Web Developer</h3>
-                <ul className="experience-bullets">
-                  <li>
-                    Developed websites and web applications for freelance
-                    clients.
-                  </li>
-                </ul>
+            <Link href="/projects?filter=freelance">
+              <div className="experience-card">
+                <div className="description">
+                  <h3>Freelance Web Developer</h3>
+                  <ul className="experience-bullets">
+                    <li>
+                      Developed websites and web applications for freelance
+                      clients.
+                    </li>
+                  </ul>
+                </div>
+                <div className="logo-container exp-icon-badge">
+                  <i className="fas fa-code"></i>
+                </div>
               </div>
-              <div className="logo-container exp-icon-badge">
-                <i className="fas fa-code"></i>
-              </div>
-            </div>
+            </Link>
 
             {/* Card for Ekathva Innovations */}
             <a
